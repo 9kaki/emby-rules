@@ -4,6 +4,7 @@
 +.yusen.us.ci
 +.yusen.cyou
 +.yusen.cc.cd
++.yusen6.ccwu.cc
 +.dijia.de
 +.haosao.de
 +.kingemby.com
